@@ -6,7 +6,7 @@ This project will most likely be achieved in 4 Milestones as set out below.
 
 * M1 - Basic Object Hydration - Scala properties hydrated [M1](https://github.com/s-mcdonald/PHPJson/pull/2)
 
-* M2 - Scala Property Instantiated
+* M2 - Scala Constructor args Instantiated
 
 * M3 - Object Denormalizers
 
