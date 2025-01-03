@@ -6,7 +6,7 @@ Fluently create Json objects using PHP.
 
 echo Json::createJsonBuilder()
         ->addNumericProperty('id', 11)
-        ->addStringProperty('title', "Perfume Oil")
+        ->addStringProperty('title', "Green Tree Frog")
         ->addNumericProperty('rating', 4.26)
         ->addNumericProperty('stock', 65)
         ->addObjectProperty(
@@ -24,7 +24,7 @@ echo Json::createJsonBuilder()
 ```json
 {
     "id": 11,
-    "title": "Perfume Oil",
+    "title": "Green Tree Frog",
     "rating": 4.26,
     "stock": 65,
     "thumbnail": {
