@@ -19,3 +19,49 @@ _Scala properties hydrated_
 * Complex Objects MUST have JsonSerializable on the parent class.
 * HYDRATE using JsonProperty attribute.
 * optional: HYDRATE using json-config
+
+
+
+** OPTIONAL** - HYDRATE with JSConfig
+
+```json
+{
+  "map": {
+    "theparent" : [
+      "\\SomeNamespace\\ParentClass::class"
+    ],
+    "thechild" : [ 
+      "\\SomeNamespace\\Another::class",
+      "\\SomeNamespace\\ExtendsAnother::class"
+    ]
+  },
+  "serializable": [
+    {
+      "name" : "theparent",
+      "serialization": {
+        "map": {
+          "phpChildObjectProperty" : "jsonPropName"
+        }
+      }
+    },
+    {
+      "name" : "thechild",
+      "serialization": {
+        "map": {
+          "username" : "userName"
+        }
+      }
+    }
+  ],
+  "deserializable": [
+    {
+      "name" : "theparent",
+      "serialization": {
+        "map": {
+          "jsonPropName" : "phpChildObjectProperty"
+        }
+      }
+    }
+  ]
+}
+```
