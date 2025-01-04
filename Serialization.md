@@ -22,7 +22,7 @@ echo $serializer->serialize($user);
 
 ## Quick Example
 ```php
-class User implements JsonSerializable
+class User
 {
     #[JsonProperty]
     public string $name;
@@ -46,7 +46,7 @@ class User implements JsonSerializable
 ## Override property names
 You can override the property or method names by supplying your own.
 ```php
-class User implements JsonSerializable
+class User
 {
     #[JsonProperty('userName')]
     public string $name;
@@ -69,7 +69,7 @@ class User implements JsonSerializable
 
 ## Example using methods
 ```php
-class User implements JsonSerializable
+class User
 {
     #[JsonProperty('creditCardNumber')]
     public function getCreditCard(): int
@@ -108,7 +108,7 @@ The JsonProperty attribute has additional arguments to handle
 deserialization targets.
 
 ```php
-class NewClassType implements JsonSerializable
+class NewClassType
 {
     // Only this property will be loaded from JSON.
     #[JsonProperty(deserialize: true)]
@@ -126,7 +126,7 @@ The `NewClassType` will instantiate the object without `$phoneNumbers` being set
 Json allows for attributes on the promoted properties.
 
 ```php
-class MyClass implements JsonSerializable
+class MyClass
 {
     public function __construct(
         #[JsonProperty('child', deserialize: true)]
@@ -150,7 +150,7 @@ $sut->someChild = new ChildClass("bar");
 ```
 
 ```php
-class ParentClass implements JsonSerializable
+class ParentClass
 {
     #[JsonProperty('userName')]
     public string $name;
@@ -159,7 +159,7 @@ class ParentClass implements JsonSerializable
     public ChildClass $someChild;
 }
 
-class ChildClass implements JsonSerializable
+class ChildClass
 {
     public function __construct(
         #[JsonProperty('childProp')]
