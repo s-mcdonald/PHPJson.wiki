@@ -6,61 +6,17 @@ This project will most likely be achieved in 4 Milestones as set out below.
 
 * M1 - Basic Object Hydration - Scala properties hydrated [M1](https://github.com/s-mcdonald/PHPJson/pull/2)
 
-* M2 - Scala Constructor args Instantiated
+* M2 - Map to Alternate Property Names as defined in JSON [M2](https://github.com/s-mcdonald/PHPJson/pull/4)
 
-* M3 - Object Denormalizers
+* M3 - Hydrate Nested Objects with Mampping
 
-* M4 - Hydrate Complex objects with the DeNormalizers
+* M4 - Object Denormalizers
+
+* M5 - Hydrate Complex objects with the DeNormalizers
 
 ## Objectives:
 
-* Hydrate Complex objects from json string
-* Complex Objects MUST have JsonSerializable on the parent class.
-* HYDRATE using JsonProperty attribute.
-* optional: HYDRATE using json-config
+* Hydrate objects from json string
+* Hydration should not requiire JsonSerializable, only for additional mapping support
 
 
-
-** OPTIONAL** - HYDRATE with JSConfig
-
-```json
-{
-  "map": {
-    "theparent" : [
-      "\\SomeNamespace\\ParentClass::class"
-    ],
-    "thechild" : [ 
-      "\\SomeNamespace\\Another::class",
-      "\\SomeNamespace\\ExtendsAnother::class"
-    ]
-  },
-  "serializable": [
-    {
-      "name" : "theparent",
-      "serialization": {
-        "map": {
-          "phpChildObjectProperty" : "jsonPropName"
-        }
-      }
-    },
-    {
-      "name" : "thechild",
-      "serialization": {
-        "map": {
-          "username" : "userName"
-        }
-      }
-    }
-  ],
-  "deserializable": [
-    {
-      "name" : "theparent",
-      "serialization": {
-        "map": {
-          "jsonPropName" : "phpChildObjectProperty"
-        }
-      }
-    }
-  ]
-}
-```
