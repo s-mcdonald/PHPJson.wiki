@@ -17,3 +17,5 @@ $user = User::createFromJson('...');
 $user = User::createFromArray('...');
 $json = User::serialize(['prop1', 'prop2']);
 ```
+
+Completed at [M1](https://github.com/s-mcdonald/PHPJson/pull/15)
