@@ -45,3 +45,27 @@ class MyUser
     public bool $isActive;
 }
 ```
+
+
+You can also Hydrate values mapped to setter methods.
+In the below example, there are 2 JsonProperty attributes for `age`.
+
+The serializer is smart enough to know to map to the setter method for hydration, and use the property for srialization.
+
+
+```php
+class MyUser 
+{
+    #[JsonProperty('name')]
+    private string $userName;
+
+    #[JsonProperty('age')]
+    private int $age;
+
+    #[JsonProperty('age')]
+    public function setAge(int $age)
+    {
+       $this->age = $age;
+    }
+}
+```
