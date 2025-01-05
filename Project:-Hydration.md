@@ -8,15 +8,14 @@ This project will most likely be achieved in 4 Milestones as set out below.
 
 * M2 - Map to Alternate Property Names as defined in JSON [M2](https://github.com/s-mcdonald/PHPJson/pull/4)
 
-* M3 - Hydrate Nested Objects with Mampping
+* M3 - Hydrate to setter methods
 
 * M4 - Object Denormalizers
 
-* M5 - Hydrate Complex objects with the DeNormalizers
+* M5 - Hydrate Nested Objects with Mapping
 
 ## Objectives:
 
-* Hydrate objects from json string
-* Hydration should not requiire JsonSerializable, only for additional mapping support
+* Hydrate objects from json string 
 
 
