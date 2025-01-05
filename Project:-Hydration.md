@@ -8,7 +8,7 @@ This project will most likely be achieved in 4 Milestones as set out below.
 
 * M2 - Map to Alternate Property Names as defined in JSON [M2](https://github.com/s-mcdonald/PHPJson/pull/4)
 
-* M3 - Hydrate to setter methods
+* M3 - Hydrate to setter methods [M3](https://github.com/s-mcdonald/PHPJson/pull/14)
 
 * M4 - Object Denormalizers
 
